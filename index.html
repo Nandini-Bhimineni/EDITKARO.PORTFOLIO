@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Editkaro Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">Editkaro.in</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#Gallery">Gallery</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero-text fade-up">
+      <h2>We Create, You Shine ✨</h2>
+      <p>Social Media Marketing & Video Editing Agency</p>
+      <a href="#portfolio" class="btn">Explore Our Work</a>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="portfolio">
+    <h2 class="section-title fade-up">Our Work</h2>
+    <div class="filters fade-up">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="gaming">Gaming</button>
+      <button class="filter-btn" data-category="football">Football</button>
+      <button class="filter-btn" data-category="ads">eCommerce Ads</button>
+      <button class="filter-btn" data-category="doc">Documentary</button>
+      <button class="filter-btn" data-category="anime">Anime</button>
+      <button class="filter-btn" data-category="color">Color Grading</button>
+    </div>
+
+    <div class="portfolio-grid">
+    
+      <div class="card gaming fade-up"><video src="assets\gaming.mp4" controls></video><h3>Gaming</h3></div>
+      <div class="card football fade-up"><video src="assets\football.mp4" controls></video><h3>Football</h3></div>
+      <div class="card ads fade-up"><video src="assets\ecommerce.mp4" controls></video><h3>eCommerce Ads</h3></div>
+      <div class="card doc fade-up"><video src="assets\documentary.mp4" controls></video><h3>Documentary</h3></div>
+      <div class="card anime fade-up"><video src="assets\anime.mp4" controls></video><h3>Anime</h3></div>
+      <div class="card color fade-up"><video src="assets\color.mp4" controls></video><h3>Color Grading</h3></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2 class="section-title fade-up">About Us</h2>
+    <div class="about-grid">
+      <div class="about-card fade-left">
+        <h3>Who We Are</h3>
+        <p>We are <b>Editkaro.in</b> – a team of creators, editors, and strategists who craft impactful stories for digital platforms.</p>
+      </div>
+      <div class="about-card fade-right">
+        <h3>What We Do</h3>
+        <p>From high-energy gaming edits to polished eCommerce ads, we deliver professional, scroll-stopping content across genres.</p>
+      </div>
+      <div class="about-card fade-left">
+        <h3>Our Vision</h3>
+        <p>To redefine digital storytelling with creativity and innovation, giving every client content that truly inspires.</p>
+      </div>
+      <div class="about-card fade-right">
+        <h3>Our Values</h3>
+        <p>🎯 Creativity • 💡 Innovation • 👥 Client First • ⭐ Excellence</p>
+      </div>
+    </div>
+  </section>
+
+ <!-- Gallery Section -->
+<section id="gallery" class="gallery">
+  <h2 class="section-title">📸 Photo Gallery</h2>
+  <p class="section-subtitle">A glimpse into our work & moments</p>
+
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="assets\image1.jpg" alt="Photo 1" onclick="openLightbox(this)"></div>
+    <div class="gallery-item"><img src="assets\image2.jpg" alt="Photo 2" onclick="openLightbox(this)"></div>
+    <div class="gallery-item"><img src="assets\image3.jpg" alt="Photo 3" onclick="openLightbox(this)"></div>
+    <div class="gallery-item"><img src="assets\image4.jpg" alt="Photo 4" onclick="openLightbox(this)"></div>
+    <div class="gallery-item"><img src="assets\image5.jpg" alt="Photo 5" onclick="openLightbox(this)"></div>
+    <div class="gallery-item"><img src="assets\image6.jpg" alt="Photo 6" onclick="openLightbox(this)"></div>
+  </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox">
+  <span class="close" onclick="closeLightbox()">&times;</span>
+  <img class="lightbox-content" id="lightbox-img">
+  <a class="prev" onclick="changeImage(-1)">&#10094;</a>
+  <a class="next" onclick="changeImage(1)">&#10095;</a>
+</div>
+
+
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <h2 class="section-title fade-up">Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card fade-left"><h3>🎬 Video Editing</h3><p>High-quality edits for YouTube, reels, and ads.</p></div>
+      <div class="service-card fade-right"><h3>🎨 Color Grading</h3><p>Professional tones & cinematic looks.</p></div>
+      <div class="service-card fade-left"><h3>📢 Social Media Marketing</h3><p>Content strategies to boost your brand.</p></div>
+      <div class="service-card fade-right"><h3>⚡ Motion Graphics</h3><p>Eye-catching animations for any platform.</p></div>
+    </div>
+  </section>
+
+  <!-- 🌟 Get in Touch Section -->
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="contact-intro">
+      Have a project in mind? Want to collaborate? Or just say hello 👋  
+      Drop us a message — we’d love to hear from you!
+    </p>
+
+    <div class="contact-content">
+      <!-- Contact Form -->
+      <form class="contact-form">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+
+</section>
+    <!-- Contact Info -->
+<div class="contact-info">
+  <h3 class="fade-in" style="--i:1">Let’s Connect</h3>
+  <p class="fade-in" style="--i:2"><i class="fas fa-envelope"></i> support@editkaro.in</p>
+  <p class="fade-in" style="--i:3"><i class="fas fa-phone"></i> 040-45678 77578</p>
+  <p class="fade-in" style="--i:4"><i class="fas fa-map-marker-alt"></i> Hyderabad, India</p>
+</div>
+
+
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Editkaro.in | Designed with ❤️ by VaultOfCodes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
